@@ -31,12 +31,6 @@ FROM Spotifydata
 ORDER BY speechiness DESC 
 LIMIT 10;  
 
--- What's the average danceability for the 10 most popular songs?
-FROM (SELECT danceability 
-FROM Spotifydata  
-ORDER BY popularity DESC 
-LIMIT 10) AS TopSongs;  
-
 -- How does the average energy compare acorss artist?  
 SELECT artist_name,
 avg(energy)AS avg_energy 
@@ -44,7 +38,6 @@ FROM Spotifydata
 GROUP BY artist_name 
 ORDER BY avg_energy DESC; 
  
-
 --Which artists have the most tracks represented?  
 SELECT artist_name, 
 COUNT(track_name) AS Number_of_tracks 
