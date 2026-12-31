@@ -45,13 +45,15 @@ FROM Spotifydata
 GROUP By artist_name 
 ORDER BY Number_of_tracks DESC; 
 
--- How do high-energy and low-energy songs compare in popularity?  
-SELECT track_name,artist_name, 
-energy, popularity, 
-CASE 
+
+-- How does average popularity compare between high-energy and low-energy songs?
+SELECT
+CASE
 WHEN energy <.5 THEN 'low_energy'
 WHEN energy >=.5 THEN 'high_energy'
-ELSE 'unknown' 
-END AS 'Energy levels' 
-FROM spotifydata
-ORDER BY popularity DESC;
+ELSE 'unknown'
+END AS Energy_levels,
+AVG(popularity) AS Avg_Popularity
+FROM Spotifydata
+GROUP BY Energy_levels
+ORDER BY Avg_Popularity DESC;
