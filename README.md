@@ -1,16 +1,17 @@
 # spotify-sql-data-analysis
-SQL project analyzing Spotify track popularity and audio characteristics.
 Spotify Music Data Analysis | SQL Project
 
 Project Overview
 
-This project uses SQL to explore a Spotify dataset and examine relationships between track popularity, artists, and audio characteristics.
+This project explores a Spotify music dataset using SQL to examine track popularity, artist trends, and audio characteristics.
 
-The goal of this project was to practice SQL querying, data aggregation, filtering, and analysis while identifying patterns within music data.
+The goal of this project was to practice querying, organizing, and analyzing data to answer questions about music trends and identify patterns across artists and tracks.
 
 Dataset
 
-The dataset includes Spotify track information and audio features, including:
+The dataset was provided through the Break Into Tech SQL coursework.
+
+It contains track-level information, including:
 
 Artist name
 
@@ -24,52 +25,54 @@ Energy
 
 Speechiness
 
-Duration (milliseconds)
+Track duration
 
-Project Objectives
+The dataset was imported into a SQL environment for analysis.
 
-The analysis explores several questions:
+Questions Explored
 
-Which tracks have the highest popularity scores?
+This project uses SQL to investigate the following questions:
 
 Which artists have the highest average track popularity?
 
-What are the average danceability scores across artists and tracks?
+Which artist released the longest song?
 
-Which tracks have the highest speechiness?
+What is the average danceability among the 10 most popular songs?
 
-How does average popularity compare between high-energy and low-energy tracks?
+Which songs have the highest speechiness scores?
 
-What are the audio characteristics of the most popular tracks?
+How does average energy vary across artists?
+
+Which artists have the most tracks represented in the dataset?
+
+How do individual high-energy and low-energy songs compare in popularity?
 
 SQL Skills Demonstrated
 
 SELECT statements
 
-WHERE filtering
-
-ORDER BY sorting
-
 Aggregate functions (AVG, COUNT)
 
-GROUP BY
+GROUP BY and ORDER BY
 
-CASE statements for conditional categorization
+Sorting and filtering results
+
+LIMIT
 
 Subqueries
 
-Tools Used
+CASE statements
 
-SQL
+Data categorization and comparison
 
-Letos
+Project Files
 
-GitHub
+spotify_analysis.sql – SQL queries used to explore and analyze the dataset.
 
-Project Findings
+spotifydata.csv – Source dataset used for the analysis.
 
-This section will summarize key findings from the completed queries, including patterns in track popularity, energy, and danceability.
+Key Takeaways
 
-Purpose
+This project provided hands-on experience using SQL to explore a structured dataset, summarize information, identify patterns, and answer data-driven questions.
 
-This project was completed as part of my continued development in SQL and data analysis, with an interest in applying analytical skills to healthcare information systems and clinical data.
+It also strengthened my understanding of aggregate functions, subqueries, grouping, sorting, and conditional logic.
