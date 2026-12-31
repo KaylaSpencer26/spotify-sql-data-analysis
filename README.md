@@ -75,4 +75,8 @@ Key Takeaways
 
 This project provided hands-on experience using SQL to explore a structured dataset, summarize information, identify patterns, and answer data-driven questions.
 
-It also strengthened my understanding of aggregate functions, subqueries, grouping, sorting, and conditional logic.
+It also strengthened my understanding of aggregate functions, subqueries, grouping, sorting, and conditional logic. 
+
+## Project Files
+- `spotify_analysis.sql` – SQL queries used to explore and analyze the dataset.
+- `spotify_top50_2021 2.csv` – Dataset used for the analysis.
